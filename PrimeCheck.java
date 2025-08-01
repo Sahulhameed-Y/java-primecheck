@@ -1,5 +1,6 @@
 import java.util.Scanner;
 
+// Prime number Program
 public class PrimeCheck {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
@@ -7,7 +8,8 @@ public class PrimeCheck {
         int num = sc.nextInt();
         boolean isPrime = true;
 
-        if (num <= 1) isPrime = false;
+        if (num <= 1)
+            isPrime = false;
         else {
             for (int i = 2; i <= Math.sqrt(num); i++) {
                 if (num % i == 0) {
